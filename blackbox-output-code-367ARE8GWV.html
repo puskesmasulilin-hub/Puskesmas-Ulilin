@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.1">
+    <title>Puskesmas Ulilin - Layanan Kesehatan Terpadu</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', sans-serif; }
+        body { background: #f5f5f5; color: #333; }
+        
+        /* Header */
+        header { background: #00897b; color: white; padding: 15px 5%; display: flex; justify-content: space-between; align-items: center; position: sticky; top: 0; z-index: 100; }
+        .logo { font-size: 1.3rem; font-weight: bold; }
+        nav a { color: white; text-decoration: none; margin-left: 20px; font-weight: 500; }
+        nav a:hover { color: #ffd700; }
+        
+        /* Hero */
+        .hero { background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1587351021759-3e566b6af7cc?w=1200') center/cover; height: 60vh; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; color: white; padding: 20px; }
+        .hero h1 { font-size: 2.5rem; margin-bottom: 10px; }
+        .hero p { font-size: 1.1rem; max-width: 600px; margin-bottom: 20px; }
+        .btn { background: #ffd700; color: #004d40; padding: 12px 25px; border-radius: 5px; text-decoration: none; font-weight: bold; transition: 0.3s; }
+        .btn:hover { background: #e6c200; }
+        
+        /* Sections */
+        .container { max-width: 1100px; margin: 0 auto; padding: 50px 20px; }
+        .section-title { text-align: center; color: #00897b; font-size: 2rem; margin-bottom: 30px; }
+        
+        /* Services Grid */
+        .services { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; }
+        .service-card { background: white; padding: 25px; border-radius: 8px; text-align: center; box-shadow: 0 3px 10px rgba(0,0,0,0.1); }
+        .service-card h3 { color: #00897b; margin: 15px 0 10px; }
+        
+        /* Table */
+        table { width: 100%; border-collapse: collapse; background: white; box-shadow: 0 3px 10px rgba(0,0,0,0.1); }
+        th, td { padding: 15px; text-align: left; border-bottom: 1px solid #ddd; }
+        th { background: #00897b; color: white; }
+        
+        /* Contact */
+        .contact { background: #004d40; color: white; padding: 50px 20px; }
+        .contact-container { max-width: 1100px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 40px; }
+        .contact-info, .contact-form { flex: 1; min-width: 300px; }
+        .contact-form input, .contact-form textarea { width: 100%; padding: 12px; margin-bottom: 15px; border: none; border-radius: 4px; }
+        .contact-form button { background: #ffd700; color: #004d40; padding: 12px 25px; border: none; border-radius: 5px; font-weight: bold; cursor: pointer; }
+        
+        /* Footer */
+        footer { background: #00332a; color: #aaa; text-align: center; padding: 15px; font-size: 0.9rem; }
+        
+        /* Responsive */
+        @media (max-width: 768px) { nav { display: none; } .hero h1 { font-size: 1.8rem; } }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">🏥 Puskesmas Ulilin</div>
+        <nav>
+            <a href="#home">Beranda</a>
+            <a href="#layanan">Layanan</a>
+            <a href="#jadwal">Jadwal</a>
+            <a href="#kontak">Kontak</a>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <h1>Melayani Dengan Sepenuh Hati</h1>
+        <p>Puskesmas Ulilin siap memberikan pelayanan kesehatan terbaik bagi masyarakat di wilayah Ulilin dan sekitarnya.</p>
+        <a href="#kontak" class="btn">Hubungi Kami</a>
+    </section>
+
+    <section id="layanan" class="container">
+        <h2 class="section-title">Layanan Unggulan</h2>
+        <div class="services">
+            <div class="service-card">
+                <h3>🏥 Poli Umum</h3>
+                <p>Pemeriksaan kesehatan umum untuk pasien umum dan peserta BPJS.</p>
+            </div>
+            <div class="service-card">
+                <h3>👶 Poli KIA & KB</h3>
+                <p>Pelayanan kesehatan ibu dan anak, imunisasi, dan program KB.</p>
+            </div>
+            <div class="service-card">
+                <h3>🦷 Poli Gigi</h3>
+                <p>Perawatan gigi dasar, pembersihan karang gigi, dan pencabutan.</p>
+            </div>
+            <div class="service-card">
+                <h3>🧪 Laboratorium</h3>
+                <p>Pemeriksaan darah, urine, dan tes kesehatan lainnya.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="jadwal" class="container">
+        <h2 class="section-title">Jadwal Praktik</h2>
+        <table>
+            <tr><th>Hari</th><th>Jam</th><th>Keterangan</th></tr>
+            <tr><td>Senin - Kamis</td><td>07:30 - 14:00</td><td>Poli Umum</td></tr>
+            <tr><td>Jumat</td><td>07:30 - 11:00</td><td>Poli Umum (Sholat Jum'at)</td></tr>
+            <tr><td>Sabtu</td><td>07:30 - 13:00</td><td>IGD 24 Jam</td></tr>
+            <tr><td>Minggu</td><td>Tutup</td><td>Libur</td></tr>
+        </table>
+    </section>
+
+    <section id="kontak" class="contact">
+        <h2 class="section-title" style="color: white;">Hubungi Kami</h2>
+        <div class="contact-container">
+            <div class="contact-info">
+                <h3>Puskesmas Ulilin</h3>
+                <p>📍 Jl. Raya Utama, Desa Ulilin, Kabupaten Belu, NTT</p>
+                <p>📞 (0389) 1234567</p>
+                <p>✉️ info@puskesmasulilin.com</p>
+                <br>
+                <p><strong>IGD 24 Jam:</strong></p>
+                <p>Hanya untuk kasus darurat dan persalinan.</p>
+            </div>
+            <div class="contact-form">
+                <form>
+                    <input type="text" placeholder="Nama Lengkap" required>
+                    <input type="email" placeholder="Email" required>
+                    <textarea rows="4" placeholder="Pesan atau Keluhan"></textarea>
+                    <button type="submit">Kirim Pesan</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2023 Puskesmas Ulilin. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
